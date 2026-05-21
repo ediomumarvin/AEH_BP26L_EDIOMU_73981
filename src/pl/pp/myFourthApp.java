@@ -1,6 +1,6 @@
 package pl.pp;
-import java.util.Scanner;
-public class myThirdApp {
+
+public class myFourthApp {
     public static void main(String[] args) {
      /* *//*  Scanner scanner = new Scanner(System.in);
         System.out.println("Enter a number greater than 100:");
