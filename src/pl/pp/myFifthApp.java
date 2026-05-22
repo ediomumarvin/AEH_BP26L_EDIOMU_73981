@@ -3,7 +3,7 @@ package pl.pp;
 public class myFifthApp {
     public static void main(String[] args) {
 
-      /*  // Calculations and display of the result for values assigned in the application code
+       /* // Calculations and display of the result for values assigned in the application code
         System.out.println("Calculations and display of the result for values assigned in the application code");
         boolean gameOver = true;
         int score = 800;
@@ -79,4 +79,3 @@ public class myFifthApp {
         return finalScore;*/
     }
 }
-
