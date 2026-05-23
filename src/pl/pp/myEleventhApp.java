@@ -2,7 +2,7 @@ package pl.pp;
 
 import java.util.*;
 
-public class myTenthApp {
+public class myEleventhApp {
     public static void main(String[] args) {
         // Array declarations - for example
         int[] a = new int[100]; // int array named a containing 100 elements
@@ -127,3 +127,5 @@ public class myTenthApp {
         System.out.println("Number of elements: " + map1.size());
     }
 }
+
+
