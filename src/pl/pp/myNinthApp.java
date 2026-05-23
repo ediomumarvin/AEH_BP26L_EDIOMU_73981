@@ -1,8 +1,6 @@
 package pl.pp;
 
-import pl.pp.Person;
-
-public class myEighthApp {
+public class myNinthApp {
     public static void main(String[] args) {
         Person person1 = new Person(); // create object person1 of class Person with default parameters/attributes
         person1.hiToAll(); // by default, fields are empty or zero so this should be displayed
