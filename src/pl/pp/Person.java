@@ -5,8 +5,6 @@ public class Person {
     public String forename; // field storing the feature forename
     public String surname; // field storing the feature surname
     public int age; // field storing the feature age
-    public String address;
-    public int yearOfBirth;
 
     /**
      * Default constructor - an element initializing object fields during its creation
@@ -26,26 +24,20 @@ public class Person {
     }
 
     // class methods defining actions possible to be performed by the object
-    public void hiToAll(){
+    public void hiToAll() {
         System.out.println("My name is " + forename + " " + surname + ". " + "I am " + age + " years old.");
     }
 
     // example method growOld, which increases the age of the object by one each time it is called
-    public int growOld(){
+    public int growOld() {
         age = age + 1;
         return age;
     }
-    public void growOld(int years) {
-        age = age + years;}
-    public void beYounger() {
-        age = age - 1;}
-
 
     // example method getName returning the value of forename of the object
-    public String getName(){
+    public String getName() {
         return forename;
     }
-
     // example method setName setting the value of forename of the object
     public void setName(String nameToSet){
         forename = nameToSet;
